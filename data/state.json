@@ -1,5 +1,5 @@
 {
- "offset": 422726153,
+ "offset": 422726154,
  "pending": [
   {
    "type": "movie",
@@ -98,7 +98,10 @@
   "comment": "Si ton fils était enlevé, tu paierais la rançon en secret ou tu appellerais la police tout de suite ?",
   "caption": "Si ton fils était enlevé, tu paierais la rançon en secret ou tu appellerais la police tout de suite ?\n#film #quoiregarder #thriller #animals #netflix",
   "modele": null,
-  "last_slide": 1
+  "last_slide": 1,
+  "zoom": {
+   "1": 1.25
+  }
  },
  "last_propose": "2026-11-29",
  "photo": null,
