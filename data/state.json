@@ -1,5 +1,5 @@
 {
- "offset": 422726155,
+ "offset": 422726158,
  "pending": [],
  "last": {
   "type": "movie",
@@ -48,9 +48,14 @@
    "hook_en": "8 candidates, 80 minutes, 1 question (affiche) + synopsis en légende",
    "pourquoi": "Règles du jeu simples et chiffrées = concept « qu'est-ce que tu ferais »",
    "publie": false
-  }
+  },
+  "custom": {
+   "1": "data/custom/29917_slide1.jpg",
+   "2": "data/custom/29917_slide2.jpg"
+  },
+  "last_slide": 2
  },
  "last_propose": "2026-11-29",
- "photo": null,
+ "photo": "data/custom/_waiting.jpg",
  "add_slide": null
 }
