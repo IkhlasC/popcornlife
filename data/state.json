@@ -1,106 +1,53 @@
 {
- "offset": 422726154,
- "pending": [
-  {
-   "type": "movie",
-   "id": 290283,
-   "title": "Honeytrap",
-   "classeur": {
-    "ligne": 3,
-    "titre": "Honeytrap",
-    "type": "movie",
-    "annee": 2014,
-    "libelle": "Honeytrap (2014)",
-    "hook_fr": "J'ai découvert de quoi ce film s'était vraiment inspiré…",
-    "legende_fr": "Tu as peut-être entendu parler de ce film… mais il est inspiré d'un vrai meurtre.",
-    "likes": 332700,
-    "compte": "@trucrimetee",
-    "hook_en": "I found out what this movie was actually inspired by…",
-    "pourquoi": "Révélation « histoire vraie » derrière un film connu : on veut savoir",
-    "publie": false
-   }
-  },
-  {
-   "type": "movie",
-   "id": 29917,
-   "title": "Exam",
-   "classeur": {
-    "ligne": 5,
-    "titre": "Exam",
-    "type": "movie",
-    "annee": 2009,
-    "libelle": "Exam (2009)",
-    "hook_fr": "8 candidats. 80 minutes. 1 seule question.",
-    "legende_fr": "Interdit de parler au surveillant, d'abîmer sa feuille ou de sortir de la salle. Tu tiendrais ?",
-    "likes": 104200,
-    "compte": "@unmissablemovies",
-    "hook_en": "8 candidates, 80 minutes, 1 question (affiche) + synopsis en légende",
-    "pourquoi": "Règles du jeu simples et chiffrées = concept « qu'est-ce que tu ferais »",
-    "publie": false
-   }
-  },
-  {
-   "type": "movie",
-   "id": 1621552,
-   "title": "La captura"
-  }
- ],
+ "offset": 422726155,
+ "pending": [],
  "last": {
   "type": "movie",
-  "id": 1236045,
-  "title": "Animals",
-  "year": "2026",
-  "rating": 6.8,
-  "platform": "Netflix",
+  "id": 29917,
+  "title": "Exam",
+  "year": "2009",
+  "rating": 6.7,
+  "platform": "",
   "texts": [
-   "un candidat pour devenir maire apprend que son fils est enlevé",
-   "Mais son pouvoir ne sert à rien, il doit réunir la rançon avec sa femme",
-   "Pour sauver leur fils, ils font des choix qui pourraient détruire leur vie"
+   "8 candidats. 80 minutes. 1 seule question.",
+   "Interdit de parler au surveillant, d'abîmer sa feuille ou de sortir de la salle",
+   "Sauf que pour entrer dans cette entreprise, ils n'ont même pas la question"
   ],
-  "poster_path": "/33MhDOKB0S5VwuaD9lZyV0v0st0.jpg",
+  "poster_path": "/9dEfYckhXJme0u4FsLA5s11CKkO.jpg",
   "candidates": [
-   "/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
-   "/tzoarEu7TsG959upiELyYPm5kO9.jpg",
-   "/s78SO0f5z9xXGsrTR4ByK0obG6n.jpg",
-   "/cGJYmcBTbuEaOCJGXsU6MUej9HN.jpg",
-   "/jmGCFcc1ZuGmjIb8NJqxQHFRMb1.jpg",
-   "/zM9Iw8NJqqN3nd6lPtwTBrKjNQV.jpg",
-   "/zq4E9AXsYTfliuipTwd0477aeKR.jpg",
-   "/e2hJkTG7PDpX8l6k04vBqZNpGs1.jpg",
-   "/ystolO8k6nDfGGzNG2TxWifg6JC.jpg",
-   "/klUjVVmMrN6urWxD76KqtvWMJWM.jpg",
-   "/bwTsjWCOUe049YEJOMAJZZQgOC.jpg",
-   "/7cpIXIZ670JoGjgEJinRxFbmJlO.jpg",
-   "/swcmyUx5lbtPB2Qd8S2VuPK901i.jpg",
-   "/44iewfUtvjptzIL09s63rdI0HCc.jpg",
-   "/4wLj5zBHq2tiDRcOR2aIjVuPhQm.jpg",
-   "/f01Xpmo9BYHWmFEoUG9BrsXFSCL.jpg",
-   "/gMLzZ5CrVqyK7PV1neq1VneBJH1.jpg",
-   "/kKGPbovCWsFJ6xcDUOdnqHVEzgY.jpg",
-   "/3l9GEYkHUghJYZKtAFDWNgXMado.jpg",
-   "/nptBaaOOrjX4ymKioKmmRwEbLAz.jpg",
-   "/7ueo1PdMU27d99pAK4IUY0DllBf.jpg",
-   "/uZf1t1CYBih0pWIJHoa1GSkoJLe.jpg",
-   "/yZ1GelrUESDLo25PcMjP8IRKvPg.jpg",
-   "/7WTFtcpUjH3DGkZ9RmoPXOGC9uR.jpg"
+   "/rwQx6uQAt3ImucZQL0Ymr9NVxTL.jpg",
+   "/iAvGInZRRgLRnBioicdnStBtfiL.jpg",
+   "/2zHcHPoz3c58Ixn8amfXEGC6jU1.jpg",
+   "/4b71nrR5zPQQYZXNhpbqO1elr52.jpg",
+   "/duzaOr1gQv7BNXVuO9j6BGeq69Z.jpg",
+   "/d6xYvLhtAgoiXlYssLyZttyMmft.jpg"
   ],
   "assign": [
-   12,
-   15,
-   23
+   0,
+   4,
+   1
   ],
   "focus": [
-   0.5,
-   0.5,
-   0.41875
+   0.6828125,
+   0.7296875,
+   0.5
   ],
-  "hashtags": "#film #quoiregarder #thriller #animals #netflix",
-  "comment": "Si ton fils était enlevé, tu paierais la rançon en secret ou tu appellerais la police tout de suite ?",
-  "caption": "Si ton fils était enlevé, tu paierais la rançon en secret ou tu appellerais la police tout de suite ?\n#film #quoiregarder #thriller #animals #netflix",
-  "modele": null,
-  "last_slide": 1,
-  "zoom": {
-   "1": 1.25
+  "hashtags": "#film #quoiregarder #thriller #huisclos #exam",
+  "comment": "Interdit de parler au surveillant, d'abîmer sa feuille ou de sortir de la salle. Tu tiendrais 80 minutes ou tu sortirais en premier ?",
+  "caption": "Interdit de parler au surveillant, d'abîmer sa feuille ou de sortir de la salle. Tu tiendrais 80 minutes ou tu sortirais en premier ?\n#film #quoiregarder #thriller #huisclos #exam",
+  "modele": {
+   "ligne": 5,
+   "titre": "Exam",
+   "type": "movie",
+   "annee": 2009,
+   "libelle": "Exam (2009)",
+   "hook_fr": "8 candidats. 80 minutes. 1 seule question.",
+   "legende_fr": "Interdit de parler au surveillant, d'abîmer sa feuille ou de sortir de la salle. Tu tiendrais ?",
+   "likes": 104200,
+   "compte": "@unmissablemovies",
+   "hook_en": "8 candidates, 80 minutes, 1 question (affiche) + synopsis en légende",
+   "pourquoi": "Règles du jeu simples et chiffrées = concept « qu'est-ce que tu ferais »",
+   "publie": false
   }
  },
  "last_propose": "2026-11-29",
