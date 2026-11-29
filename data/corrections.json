@@ -208,5 +208,12 @@
   "avant": "Aucun enfant n'est né depuis 18 ans",
   "apres": "Ici, aucun enfant n’est né depuis 18 ans",
   "date": "2026-11-26"
+ },
+ {
+  "film": "Animals",
+  "slide": 1,
+  "avant": "Un candidat à la mairie de Los Angeles apprend que son fils est enlevé",
+  "apres": "un candidat pour devenir maire apprend que son fils est enlevé",
+  "date": "2026-11-29"
  }
 ]
