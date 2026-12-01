@@ -1,117 +1,69 @@
 {
- "offset": 422726164,
- "pending": [
-  {
-   "type": "movie",
-   "id": 290283,
-   "title": "Honeytrap",
-   "classeur": {
-    "ligne": 3,
-    "titre": "Honeytrap",
-    "type": "movie",
-    "annee": 2014,
-    "libelle": "Honeytrap (2014)",
-    "hook_fr": "J'ai découvert de quoi ce film s'était vraiment inspiré…",
-    "legende_fr": "Tu as peut-être entendu parler de ce film… mais il est inspiré d'un vrai meurtre.",
-    "likes": 332700,
-    "compte": "@trucrimetee",
-    "hook_en": "I found out what this movie was actually inspired by…",
-    "pourquoi": "Révélation « histoire vraie » derrière un film connu : on veut savoir",
-    "publie": false
-   }
-  },
-  {
-   "type": "movie",
-   "id": 13811,
-   "title": "Prédictions",
-   "classeur": {
-    "ligne": 8,
-    "titre": "Prédictions",
-    "type": "movie",
-    "annee": 2009,
-    "libelle": "Prédictions / Knowing (2009)",
-    "hook_fr": "Une école déterre une capsule temporelle enterrée depuis 50 ans…",
-    "legende_fr": "Ce qu'il y a dedans va tout changer.",
-    "likes": 49300,
-    "compte": "@reenix500",
-    "hook_en": "A school digs out a hidden time capsule",
-    "pourquoi": "Mystère concret, pas de jugement sur le film",
-    "publie": false
-   }
-  },
-  {
-   "type": "tv",
-   "id": 291507,
-   "title": "The Body"
-  }
- ],
+ "offset": 422726166,
+ "pending": [],
  "last": {
   "type": "movie",
-  "id": 1538,
-  "title": "Collatéral",
-  "year": "2004",
-  "rating": 7.3,
+  "id": 44040,
+  "title": "Devil",
+  "year": "2010",
+  "rating": 6.1,
   "platform": "",
   "texts": [
-   "Un chauffeur de taxi fait monter le mauvais passager…",
-   "Il lui offre 600 dollars, mais Max se rend compte que c'est un a*sassin"
+   "Des inconnus restent bloqués dans un ascenseur…",
+   "Très vite, ils comprennent que le Diable est juste en dessous d'eux"
   ],
-  "poster_path": "/x6OIJWkwe6Kj4pQXTkhhBb7gluA.jpg",
+  "poster_path": "/inf3mp1sNFH5WYJJw3Mlc4eUTNw.jpg",
   "candidates": [
-   "/qVzmXKKOTtd3szkiCheCNrfa394.jpg",
-   "/NOhG4fLCiddzi4XroiUkRfa35y.jpg",
-   "/bP2IciRIfdAvvs2QMTffQBv72M7.jpg",
-   "/55vfQqilh6KNCxym03v7cMMCTqs.jpg",
-   "/nrDDTgU0tAHVlwCQ02cUWlPGtiQ.jpg",
-   "/4Q9UK0Dy32jW9uCs6KQS4hPMA0A.jpg",
-   "/eY6bnNP10bWljC19v8UXAScHyuP.jpg",
-   "/fOXKSR0xZSFafZtWvzKoODIdsB5.jpg",
-   "/lEfZFNs5hr1Pgn4vpb7X31J927x.jpg",
-   "/uTu56aeRjIDpiew4qPfeBSFK1KO.jpg",
-   "/pNLr6dMaSbmfjmMNtny78JIWHCd.jpg",
-   "/454DbY67zknUt3DHW2yhdllLFaf.jpg",
-   "/3NmT5Pupc3Sip7ewUA7Dl2rxKhJ.jpg",
-   "/axJCpW1L9WYTLCH7WOEHM35agoQ.jpg",
-   "/zIvmia6MLNdHbd4rmaZ2Uh8Y41U.jpg",
-   "/9fvokio0yfpUZTBPbNFq8u86rE4.jpg",
-   "/6Bx1Fv4YOScoWD6fXN8hDYYNvYS.jpg",
-   "/k5VIFeDjruZYSDlIvLuvJo74pqN.jpg",
-   "/iN9N6Y83frN3wb0tveCJ8r6lwzJ.jpg",
-   "/iESpfM2UTiGT8luh5foPvGiRvCp.jpg",
-   "/byUjwb1CeIDjxgirlT357lzHseP.jpg",
-   "/8inUzziLAeNOd4jgHSBm0aa6R6t.jpg",
-   "/gJfzuMOtYBzkqttjG95mrKMxM7G.jpg",
-   "/5Tu3qttNys44eCukkixPAQxIPnO.jpg"
+   "/ixdki635IBcNserCl7GHbqiQOJf.jpg",
+   "/yuGyks7DE9NrRfguRWYomN4KNcm.jpg",
+   "/863md0KwSPsXfKxrUYY2QRUcJQO.jpg",
+   "/h37UlKg8bWWCjq7gOEOIurTHTp2.jpg",
+   "/fr9AyxkrN5mFusTMNXQVz6SsBdE.jpg",
+   "/3o7hyb55ZzDAMbZ1w3dWK2ZGaLM.jpg",
+   "/yaJPJAsi3q1Ge1VzHFF3CA6ynIj.jpg",
+   "/aLX5HwLfNHXVCHVh1aDfMVDbmHs.jpg",
+   "/sdVVyid8qQXWlrfkQyPmSvY2Sdw.jpg",
+   "/rVgQvIsxctS4FkUxYJ2CLetgtWC.jpg",
+   "/q2gVttRraqKJi8OCQc9hiihzdCv.jpg",
+   "/7tr8ttHR7sYStgtuFFlNVVsGov6.jpg",
+   "/jMuh27eteB1lgqVEUA5pwhPS3zV.jpg",
+   "/nkOD8tsLTyVfgyWITwziKz2mCNW.jpg",
+   "/5WtxDhzuCmsI1GXCwIyzwNBpHLU.jpg",
+   "/g9erG9YlXzFWFalSVeRvz923OOc.jpg",
+   "/cTswHEm4lMzjDizzzwxsg5OMALA.jpg",
+   "/9Z2TedprjTQqX1zdbAM1HqpXEFv.jpg",
+   "/5zDmkryESWhZgqCJWu5lmu7Y4Wo.jpg",
+   "/3OGS54HFsUfUhUpYl2oKMwEalTQ.jpg",
+   "/tczHNwazhPT07hpnbAH7E2Z15wt.jpg",
+   "/acGrqLOLggmOqo7KUnX0h66fpxJ.jpg",
+   "/7u6nGBsvgnZzdEeEnwdg8MNbPKG.jpg",
+   "/qcvOB2B7TulwptiySiI0R800y9r.jpg"
   ],
   "assign": [
-   0,
-   20
+   3,
+   2
   ],
   "focus": [
-   0.66796875,
-   0.45
+   0.5,
+   0.5
   ],
-  "hashtags": "#film #quoiregarder #thriller #suspense #collateral",
-  "comment": "Imagine t'en rendre compte trop tard… 😳 Tu refuses les 600 dollars dès le départ ou tu montes quand même ?",
-  "caption": "Imagine t'en rendre compte trop tard… 😳 Tu refuses les 600 dollars dès le départ ou tu montes quand même ?\n#film #quoiregarder #thriller #suspense #collateral",
+  "hashtags": "#film #quoiregarder #horreur #huisclos #devil",
+  "comment": "Et l'un d'eux n'est pas humain. Tu le repères tout de suite ou tu paniques avant ?",
+  "caption": "Et l'un d'eux n'est pas humain. Tu le repères tout de suite ou tu paniques avant ?\n#film #quoiregarder #horreur #huisclos #devil",
   "modele": {
-   "ligne": 4,
-   "titre": "Collateral",
+   "ligne": 12,
+   "titre": "Devil",
    "type": "movie",
-   "annee": 2004,
-   "libelle": "Collateral (2004)",
-   "hook_fr": "Un chauffeur de taxi fait monter le mauvais passager…",
-   "legende_fr": "Imagine t'en rendre compte trop tard… 😳",
-   "likes": 287500,
-   "compte": "@benitob.mp4",
-   "hook_en": "A taxi driver picks up the wrong passenger…",
-   "pourquoi": "Situation banale qui bascule, le spectateur se met à sa place",
-   "publie": false
-  },
-  "custom": {
-   "1": "data/custom/1538_slide1.jpg"
-  },
-  "last_slide": 1
+   "annee": 2010,
+   "libelle": "Devil (2010) – à confirmer",
+   "hook_fr": "Des inconnus restent bloqués dans un ascenseur…",
+   "legende_fr": "Et l'un d'eux n'est pas humain.",
+   "likes": 27300,
+   "compte": "Scenz",
+   "hook_en": "A group of strangers get stuck on an elevator",
+   "pourquoi": "Huis clos simple + menace",
+   "publie": true
+  }
  },
  "last_propose": "2026-12-01",
  "photo": null,
