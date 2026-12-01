@@ -1,6 +1,50 @@
 {
- "offset": 422726162,
- "pending": [],
+ "offset": 422726163,
+ "pending": [
+  {
+   "type": "movie",
+   "id": 290283,
+   "title": "Honeytrap",
+   "classeur": {
+    "ligne": 3,
+    "titre": "Honeytrap",
+    "type": "movie",
+    "annee": 2014,
+    "libelle": "Honeytrap (2014)",
+    "hook_fr": "J'ai découvert de quoi ce film s'était vraiment inspiré…",
+    "legende_fr": "Tu as peut-être entendu parler de ce film… mais il est inspiré d'un vrai meurtre.",
+    "likes": 332700,
+    "compte": "@trucrimetee",
+    "hook_en": "I found out what this movie was actually inspired by…",
+    "pourquoi": "Révélation « histoire vraie » derrière un film connu : on veut savoir",
+    "publie": false
+   }
+  },
+  {
+   "type": "movie",
+   "id": 44040,
+   "title": "Devil",
+   "classeur": {
+    "ligne": 12,
+    "titre": "Devil",
+    "type": "movie",
+    "annee": 2010,
+    "libelle": "Devil (2010) – à confirmer",
+    "hook_fr": "Des inconnus restent bloqués dans un ascenseur…",
+    "legende_fr": "Et l'un d'eux n'est pas humain.",
+    "likes": 27300,
+    "compte": "Scenz",
+    "hook_en": "A group of strangers get stuck on an elevator",
+    "pourquoi": "Huis clos simple + menace",
+    "publie": false
+   }
+  },
+  {
+   "type": "tv",
+   "id": 332839,
+   "title": "La loi de la bête"
+  }
+ ],
  "last": {
   "type": "movie",
   "id": 1538,
@@ -69,7 +113,7 @@
   },
   "last_slide": 1
  },
- "last_propose": "2026-11-30",
+ "last_propose": "2026-12-01",
  "photo": null,
  "add_slide": null
 }
