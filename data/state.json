@@ -1,5 +1,5 @@
 {
- "offset": 422726166,
+ "offset": 422726168,
  "pending": [],
  "last": {
   "type": "movie",
@@ -63,7 +63,12 @@
    "hook_en": "A group of strangers get stuck on an elevator",
    "pourquoi": "Huis clos simple + menace",
    "publie": true
-  }
+  },
+  "custom": {
+   "1": "data/custom/44040_slide1.jpg",
+   "2": "data/custom/44040_slide2.jpg"
+  },
+  "last_slide": 2
  },
  "last_propose": "2026-12-01",
  "photo": null,
