@@ -1,118 +1,72 @@
 {
- "offset": 422726169,
- "pending": [
-  {
-   "type": "movie",
-   "id": 290283,
-   "title": "Honeytrap",
-   "classeur": {
-    "ligne": 3,
-    "titre": "Honeytrap",
-    "type": "movie",
-    "annee": 2014,
-    "libelle": "Honeytrap (2014)",
-    "hook_fr": "J'ai découvert de quoi ce film s'était vraiment inspiré…",
-    "legende_fr": "Tu as peut-être entendu parler de ce film… mais il est inspiré d'un vrai meurtre.",
-    "likes": 332700,
-    "compte": "@trucrimetee",
-    "hook_en": "I found out what this movie was actually inspired by…",
-    "pourquoi": "Révélation « histoire vraie » derrière un film connu : on veut savoir",
-    "publie": false
-   }
-  },
-  {
-   "type": "movie",
-   "id": 10066,
-   "title": "La Maison de cire",
-   "classeur": {
-    "ligne": 11,
-    "titre": "La Maison de cire",
-    "type": "movie",
-    "annee": 2005,
-    "libelle": "La Maison de cire (2005)",
-    "hook_fr": "Imagine : tu te perds et tu atterris dans une maison entièrement en cire",
-    "legende_fr": "Un concept qui fait froid dans le dos.",
-    "likes": 27600,
-    "compte": "@reenix500",
-    "hook_en": "Imagine you're getting lost and end up in a wax house",
-    "pourquoi": "« Imagine » met le spectateur dans le film",
-    "publie": false
-   }
-  },
-  {
-   "type": "tv",
-   "id": 332839,
-   "title": "La loi de la bête"
-  }
- ],
+ "offset": 422726171,
+ "pending": [],
  "last": {
   "type": "movie",
-  "id": 44040,
-  "title": "Devil",
-  "year": "2010",
+  "id": 10066,
+  "title": "La Maison de cire",
+  "year": "2005",
   "rating": 6.1,
   "platform": "",
   "texts": [
-   "Des inconnus restent bloqués dans un ascenseur…",
-   "très vite, ils comprennent que parmi l’un d’eux se cachent le diable"
+   "Imagine : tu te perds et tu atterris dans une maison entièrement en cire",
+   "Tu te rends compte que chaque poupée de cire cache le corps d'un vrai visiteur",
+   "Deux hommes te traquent pour faire de toi leur prochaine poupée"
   ],
-  "poster_path": "/inf3mp1sNFH5WYJJw3Mlc4eUTNw.jpg",
+  "poster_path": "/j4TVuhvQoVtyLA7daTpGqNycaBI.jpg",
   "candidates": [
-   "/ixdki635IBcNserCl7GHbqiQOJf.jpg",
-   "/yuGyks7DE9NrRfguRWYomN4KNcm.jpg",
-   "/863md0KwSPsXfKxrUYY2QRUcJQO.jpg",
-   "/h37UlKg8bWWCjq7gOEOIurTHTp2.jpg",
-   "/fr9AyxkrN5mFusTMNXQVz6SsBdE.jpg",
-   "/3o7hyb55ZzDAMbZ1w3dWK2ZGaLM.jpg",
-   "/yaJPJAsi3q1Ge1VzHFF3CA6ynIj.jpg",
-   "/aLX5HwLfNHXVCHVh1aDfMVDbmHs.jpg",
-   "/sdVVyid8qQXWlrfkQyPmSvY2Sdw.jpg",
-   "/rVgQvIsxctS4FkUxYJ2CLetgtWC.jpg",
-   "/q2gVttRraqKJi8OCQc9hiihzdCv.jpg",
-   "/7tr8ttHR7sYStgtuFFlNVVsGov6.jpg",
-   "/jMuh27eteB1lgqVEUA5pwhPS3zV.jpg",
-   "/nkOD8tsLTyVfgyWITwziKz2mCNW.jpg",
-   "/5WtxDhzuCmsI1GXCwIyzwNBpHLU.jpg",
-   "/g9erG9YlXzFWFalSVeRvz923OOc.jpg",
-   "/cTswHEm4lMzjDizzzwxsg5OMALA.jpg",
-   "/9Z2TedprjTQqX1zdbAM1HqpXEFv.jpg",
-   "/5zDmkryESWhZgqCJWu5lmu7Y4Wo.jpg",
-   "/3OGS54HFsUfUhUpYl2oKMwEalTQ.jpg",
-   "/tczHNwazhPT07hpnbAH7E2Z15wt.jpg",
-   "/acGrqLOLggmOqo7KUnX0h66fpxJ.jpg",
-   "/7u6nGBsvgnZzdEeEnwdg8MNbPKG.jpg",
-   "/qcvOB2B7TulwptiySiI0R800y9r.jpg"
+   "/2J7re6BvXXxLFXCYZpTUmRKkTHn.jpg",
+   "/yZmzr8lXgvf4VIZplvrJiYfv5FR.jpg",
+   "/9TlusG2OU760Pv8FZGmzlYYmZ6h.jpg",
+   "/o2Oc3K3mjR6nQ7MZj1m1vlyfKM1.jpg",
+   "/k90fW1UtA59GK6uXvXlzkhxuaLB.jpg",
+   "/kr0WCba8b2839Qb0NT9y7OlNJSV.jpg",
+   "/yLsdSphvIi16nIMMcJyuy9iSNvG.jpg",
+   "/z5BC85urFiPGBlVKrjyfWygJB8I.jpg",
+   "/zOJzSu88GNJFBVmSFXy6Bm3IL0q.jpg",
+   "/5uGbXZArH68q9vWTxmfV0CCfbFk.jpg",
+   "/tcZuAaarJIe9KChR6qrLnYQ9m5t.jpg",
+   "/1cNayAue1uit8x4gS7Dvq9htDvs.jpg",
+   "/xJatRe5v6gpGyoZLedBuQMptR6g.jpg",
+   "/wbiFk5D2eovADaXPiC12apZb2BQ.jpg",
+   "/viV0sgNQawyNuY9McBlDpvB09pA.jpg",
+   "/e79Uoq7fgPCjQ9WxuJqhj72ihXg.jpg",
+   "/fSfw8B7E6ygclvZCvNZOwkFwzx3.jpg",
+   "/5f8TYOw4RdZaXXrvt015bFvzfcb.jpg",
+   "/84cRZ8NvVBmF6XEGRddQ1POiUHp.jpg",
+   "/cmkT7eTxFHw8qLLoZJPFK49hGwC.jpg",
+   "/kMO7bwePmYK3jTATJVeZJ5OSuPz.jpg",
+   "/lcdT0IVpgyVy1ZuQMCgU0dWT1QV.jpg",
+   "/dF93qt80xbFu6WYdZLhisulSUi4.jpg",
+   "/5By5uKN6UMkr77mT3dZcuIKFcns.jpg"
   ],
   "assign": [
-   3,
-   2
+   13,
+   20,
+   4
   ],
   "focus": [
+   0.65703125,
    0.5,
-   0.5
+   0.459375
   ],
-  "hashtags": "#film #quoiregarder #horreur #huisclos #devil",
-  "comment": "Et l'un d'eux n'est pas humain. Tu le repères tout de suite ou tu paniques avant ?",
-  "caption": "Et l'un d'eux n'est pas humain. Tu le repères tout de suite ou tu paniques avant ?\n#film #quoiregarder #horreur #huisclos #devil",
+  "hashtags": "#film #quoiregarder #horreur #survie #lamaisondecire",
+  "comment": "Un concept qui fait froid dans le dos. Tu cours te cacher ou tu restes avec ton groupe ?",
+  "caption": "Un concept qui fait froid dans le dos. Tu cours te cacher ou tu restes avec ton groupe ?\n#film #quoiregarder #horreur #survie #lamaisondecire",
   "modele": {
-   "ligne": 12,
-   "titre": "Devil",
+   "ligne": 11,
+   "titre": "La Maison de cire",
    "type": "movie",
-   "annee": 2010,
-   "libelle": "Devil (2010) – à confirmer",
-   "hook_fr": "Des inconnus restent bloqués dans un ascenseur…",
-   "legende_fr": "Et l'un d'eux n'est pas humain.",
-   "likes": 27300,
-   "compte": "Scenz",
-   "hook_en": "A group of strangers get stuck on an elevator",
-   "pourquoi": "Huis clos simple + menace",
-   "publie": true
-  },
-  "custom": {
-   "1": "data/custom/44040_slide1.jpg",
-   "2": "data/custom/44040_slide2.jpg"
-  },
-  "last_slide": 2
+   "annee": 2005,
+   "libelle": "La Maison de cire (2005)",
+   "hook_fr": "Imagine : tu te perds et tu atterris dans une maison entièrement en cire",
+   "legende_fr": "Un concept qui fait froid dans le dos.",
+   "likes": 27600,
+   "compte": "@reenix500",
+   "hook_en": "Imagine you're getting lost and end up in a wax house",
+   "pourquoi": "« Imagine » met le spectateur dans le film",
+   "publie": false
+  }
  },
  "last_propose": "2026-12-02",
  "photo": null,
