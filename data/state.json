@@ -40,9 +40,9 @@
    }
   },
   {
-   "type": "tv",
-   "id": 332839,
-   "title": "La loi de la bête"
+   "type": "movie",
+   "id": 1492640,
+   "title": "UNABOMBER"
   }
  ],
  "last": {
@@ -106,7 +106,7 @@
    "publie": false
   }
  },
- "last_propose": "2026-12-03",
+ "last_propose": "2026-12-04",
  "photo": null,
  "add_slide": null
 }
