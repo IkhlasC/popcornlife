@@ -1,5 +1,5 @@
 {
- "offset": 422726174,
+ "offset": 422726176,
  "pending": [],
  "last": {
   "type": "movie",
@@ -49,7 +49,12 @@
    "hook_en": "Poor people are invited to a strange dinner party",
    "pourquoi": "Injustice + dilemme moral, comme tes meilleurs posts",
    "publie": false
-  }
+  },
+  "custom": {
+   "1": "data/custom/97051_slide1.jpg",
+   "2": "data/custom/97051_slide2.jpg"
+  },
+  "last_slide": 2
  },
  "last_propose": "2026-12-04",
  "photo": null,
