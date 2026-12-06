@@ -26,9 +26,9 @@
    "title": "La loi de la bête"
   },
   {
-   "type": "movie",
-   "id": 1379537,
-   "title": "The Gallerist"
+   "type": "tv",
+   "id": 136283,
+   "title": "The Glory"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2026-12-05",
+ "last_propose": "2026-12-06",
  "photo": null,
  "add_slide": null
 }
