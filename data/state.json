@@ -21,14 +21,14 @@
    }
   },
   {
-   "type": "tv",
-   "id": 332839,
-   "title": "La loi de la bête"
+   "type": "movie",
+   "id": 1379537,
+   "title": "The Gallerist"
   },
   {
-   "type": "tv",
-   "id": 136283,
-   "title": "The Glory"
+   "type": "movie",
+   "id": 763215,
+   "title": "La Demoiselle et le dragon"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2026-12-06",
+ "last_propose": "2026-12-07",
  "photo": null,
  "add_slide": null
 }
