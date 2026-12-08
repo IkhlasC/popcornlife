@@ -26,9 +26,9 @@
    "title": "The Gallerist"
   },
   {
-   "type": "movie",
-   "id": 763215,
-   "title": "La Demoiselle et le dragon"
+   "type": "tv",
+   "id": 225634,
+   "title": "Monstres : L'Histoire de Lyle et Erik Menendez"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2026-12-07",
+ "last_propose": "2026-12-08",
  "photo": null,
  "add_slide": null
 }
