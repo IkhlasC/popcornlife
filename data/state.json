@@ -26,9 +26,9 @@
    "title": "Au nom d'un autre"
   },
   {
-   "type": "movie",
-   "id": 906126,
-   "title": "Le Cercle des neiges"
+   "type": "tv",
+   "id": 270596,
+   "title": "Le Meurtre de JonBenét Ramsey"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2026-12-18",
+ "last_propose": "2026-12-19",
  "photo": null,
  "add_slide": null
 }
