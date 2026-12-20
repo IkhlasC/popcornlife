@@ -21,14 +21,14 @@
    }
   },
   {
-   "type": "movie",
-   "id": 1623160,
-   "title": "Au nom d'un autre"
-  },
-  {
    "type": "tv",
    "id": 270596,
    "title": "Le Meurtre de JonBenét Ramsey"
+  },
+  {
+   "type": "movie",
+   "id": 1623160,
+   "title": "Au nom d'un autre"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2026-12-19",
+ "last_propose": "2026-12-20",
  "photo": null,
  "add_slide": null
 }
