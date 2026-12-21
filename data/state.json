@@ -21,14 +21,14 @@
    }
   },
   {
-   "type": "tv",
-   "id": 270596,
-   "title": "Le Meurtre de JonBenét Ramsey"
-  },
-  {
    "type": "movie",
    "id": 1623160,
    "title": "Au nom d'un autre"
+  },
+  {
+   "type": "tv",
+   "id": 113988,
+   "title": "DAHMER - Monstre : L'Histoire de Jeffrey Dahmer"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2026-12-20",
+ "last_propose": "2026-12-21",
  "photo": null,
  "add_slide": null
 }
