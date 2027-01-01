@@ -21,14 +21,14 @@
    }
   },
   {
-   "type": "tv",
-   "id": 270596,
-   "title": "Le Meurtre de JonBenét Ramsey"
+   "type": "movie",
+   "id": 1623160,
+   "title": "Au nom d'un autre"
   },
   {
    "type": "movie",
-   "id": 906126,
-   "title": "Le Cercle des neiges"
+   "id": 1492640,
+   "title": "UNABOMBER"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2026-12-31",
+ "last_propose": "2027-01-01",
  "photo": null,
  "add_slide": null
 }
