@@ -26,9 +26,9 @@
    "title": "Au nom d'un autre"
   },
   {
-   "type": "movie",
-   "id": 1492640,
-   "title": "UNABOMBER"
+   "type": "tv",
+   "id": 285838,
+   "title": "If Wishes Could Kill"
   }
  ],
  "last": {
@@ -86,7 +86,7 @@
   },
   "last_slide": 2
  },
- "last_propose": "2027-01-01",
+ "last_propose": "2027-01-02",
  "photo": null,
  "add_slide": null
 }
